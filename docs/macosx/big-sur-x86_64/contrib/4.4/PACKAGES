@@ -1,19 +1,19 @@
 Package: StratoBayes
-Version: 0.5.1
+Version: 0.6.0
 Depends: R (>= 4.1.0),
 Imports: abind, base64enc, cli (>= 3.1.0), cluster, dbscan, jsonlite,
         protoclust, Rcpp (>= 1.0.8), splines, stats, StratoSegment (>=
         0.1.3),
 LinkingTo: Rcpp
 Suggests: bslib, callr, coda, crayon, data.table, digest, MASS, mcmcse,
-        future (>= 1.22.0), future.apply, parallelly, gridExtra, knitr,
+        future (>= 1.40.0), future.apply, parallelly, gridExtra, knitr,
         ks, Matrix, shinytest2, Rdpack (>= 2.3), RhpcBLASctl,
         rmarkdown, SDAR, spelling, shiny, shinyjs, quarto, readxl,
         testthat (>= 3.0), tibble, vdiffr, withr,
 License: file LICENSE
-MD5sum: 69e4b465a6c8bd23243499a45770116a
-Built: R 4.4.0; x86_64-apple-darwin20; 2026-11-23 22:22:19 UTC; unix
-File: StratoBayes_0.5.1.tgz
+MD5sum: cc8789ce9f3885238c1e66826b9d4b48
+Built: R 4.4.0; x86_64-apple-darwin20; 2026-12-02 11:25:10 UTC; unix
+File: StratoBayes_0.6.0.tgz
 
 Package: StratoSegment
 Version: 0.1.3
